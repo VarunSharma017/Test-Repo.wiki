@@ -6,7 +6,7 @@ Hey welcome to My Page
 <p>
 <li>Name :Varun Sharma</li>
 <li>Designation : Data Scientist 2 </li>
-<li> Hobbies: Cycling, Playing Guita, Visiting new places </li>
+<li> Hobbies: Cycling, Playing Guitar, Visiting new places </li>
 </p>
 
 
